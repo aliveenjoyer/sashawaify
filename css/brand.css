@@ -23,8 +23,8 @@ body { background: radial-gradient(ellipse 60% 70% at 50% 45%, rgba(10, 8, 10, .
 .bhero.slim h1 { font-size: 26px; }
 .bhero.slim .bhero-row { margin-top: 10px; }
 @media (max-width: 760px) {
-  body { background: linear-gradient(rgba(10, 8, 10, .6), rgba(10, 8, 10, .6)), #0e090d url("../assets/brand/bg-m.jpg") center top / cover no-repeat;
-    background-attachment: scroll; }
+  body { background: linear-gradient(rgba(10, 8, 10, .55), rgba(10, 8, 10, .55)), #0e090d url("../assets/brand/bg.jpg") 50% 0 / auto 100vh no-repeat;
+    background-attachment: fixed; }
   #bh { padding-top: 12px; }
   .bhero { min-height: 420px; background-position: 66% 0; }
   .bhero::before { background: linear-gradient(0deg, rgba(10, 10, 10, .94) 0%, rgba(10, 10, 10, .6) 36%, rgba(10, 10, 10, 0) 64%); }
