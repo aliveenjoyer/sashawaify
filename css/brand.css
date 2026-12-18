@@ -10,7 +10,7 @@ body { background: radial-gradient(ellipse 60% 70% at 50% 45%, rgba(10, 8, 10, .
 #bh { padding-top: 4px; }
 #bh.bh-full, #bh.bh-slim { margin-bottom: 16px; }
 .bhero { position: relative; isolation: isolate; overflow: hidden; border-radius: 22px; min-height: 380px; display: flex; align-items: flex-end;
-  background: #0d0a0d url("../assets/brand/hero.jpg") 72% 22% / cover no-repeat; }
+  background: #0d0a0d url("../assets/brand/hero.jpg") 60% 30% / cover no-repeat; }
 .bhero::before { content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(90deg, rgba(10, 10, 10, .9) 0%, rgba(10, 10, 10, .62) 34%, rgba(10, 10, 10, 0) 62%),
     linear-gradient(0deg, rgba(10, 10, 10, .55) 0%, rgba(10, 10, 10, 0) 45%); }
@@ -18,7 +18,7 @@ body { background: radial-gradient(ellipse 60% 70% at 50% 45%, rgba(10, 8, 10, .
 .bhero h1 { font-size: 44px; }
 .bhero p { margin-top: 10px; color: var(--dim); max-width: 400px; }
 .bhero-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
-.bhero.slim { min-height: 150px; background-position: 74% 8%; }
+.bhero.slim { min-height: 150px; background-position: 60% 24%; }
 .bhero.slim .bhero-t { padding: 22px 26px; }
 .bhero.slim h1 { font-size: 26px; }
 .bhero.slim .bhero-row { margin-top: 10px; }
